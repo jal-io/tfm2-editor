@@ -372,3 +372,6 @@ TFM2 Editor was created with AI-assisted coding and uses AI-assisted artwork. Th
 TFM2 Editor is an unofficial community project and is not affiliated with or endorsed by Team Samoyed.
 
 Teamfight Manager 2 and related game content belong to their respective rights holders.
+
+
+<!-- Temporary README write-access test. -->
